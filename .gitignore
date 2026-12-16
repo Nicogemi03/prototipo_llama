@@ -1,0 +1,15 @@
+build/
+*.gguf
+*.so
+*.so.*
+*.dll
+*.dylib
+*.session
+*.log
+.vscode/
+.idea/
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
